@@ -11,12 +11,47 @@ rules:
   - intent: goodbye
   - action: utter_goodbye
 
-- rule: Enviar preguntas a FastAPI (Llama 3)
+- rule: Responder sobre el perfil
   steps:
-  - intent: hacer_pregunta
-  - action: action_consultar_pdf
+  - intent: preguntar_perfil
+  - action: utter_perfil
 
-- rule: Enviar todo lo que no entienda a FastAPI (Fallback)
+- rule: Responder sobre el plan de estudios
+  steps:
+  - intent: preguntar_plan_estudios
+  - action: utter_plan_estudios
+
+- rule: Responder sobre requisitos de ingreso
+  steps:
+  - intent: preguntar_requisitos_ingreso
+  - action: utter_requisitos_ingreso
+
+- rule: Responder sobre requisitos de graduación
+  steps:
+  - intent: preguntar_requisitos_graduacion
+  - action: utter_requisitos_graduacion
+
+- rule: Responder sobre prácticas
+  steps:
+  - intent: preguntar_practicas
+  - action: utter_practicas
+
+- rule: Responder sobre documentos
+  steps:
+  - intent: preguntar_documentos
+  - action: utter_documentos
+
+- rule: Responder sobre contacto
+  steps:
+  - intent: preguntar_contacto
+  - action: utter_contacto
+
+- rule: Fallback para lo que no entienda
   steps:
   - intent: nlu_fallback
-  - action: action_consultar_pdf
+  - action: utter_default
+
+- rule: Responder preguntas fuera de contexto
+  steps:
+  - intent: out_of_scope
+  - action: utter_out_of_scope

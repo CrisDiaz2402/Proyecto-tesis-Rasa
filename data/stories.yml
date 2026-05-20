@@ -1,9 +1,30 @@
 version: "3.1"
 
 stories:
-- story: Conversacion basica
+- story: Saludo y despedida
   steps:
   - intent: greet
   - action: utter_greet
   - intent: goodbye
   - action: utter_goodbye
+
+- story: Saludo y pregunta sobre plan de estudios
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: preguntar_plan_estudios
+  - action: utter_plan_estudios
+
+- story: Saludo y pregunta sobre perfil
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: preguntar_perfil
+  - action: utter_perfil
+
+- story: Pregunta encadenada plan y graduación
+  steps:
+  - intent: preguntar_plan_estudios
+  - action: utter_plan_estudios
+  - intent: preguntar_requisitos_graduacion
+  - action: utter_requisitos_graduacion

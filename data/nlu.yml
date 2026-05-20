@@ -4,93 +4,129 @@ nlu:
 - intent: greet
   examples: |
     - hola
-    - buenos dias
+    - buenos días
     - buenas tardes
+    - buenas noches
     - saludos
     - hey
     - qué tal
+    - hola cómo estás
     - buen día
-    - buenas noches
-    - hola, cómo estás
 
 - intent: goodbye
   examples: |
-    - adios
+    - adiós
     - hasta luego
     - chao
     - nos vemos
     - me voy
     - hasta pronto
     - bye
+    - gracias hasta luego
 
-- intent: hacer_pregunta
+- intent: preguntar_perfil
   examples: |
-    - ¿Cuáles son las materias del primer nivel?
-    - dime los créditos para graduarme
-    - cuántos semestres dura la carrera
-    - requisitos de graduación
-    - en qué nivel se da programación
-    - háblame de la materia de software
-    - quiero hacer una consulta sobre la malla
-    - me puedes decir las horas de practicas
-    - cuántas horas de aprendizaje autónomo
-    - qué materias me toca ver
-    - información sobre titulación
-    - cuántas horas de aprendizaje autónomo exige la carrera
-    - cuántas horas de aprendizaje práctico experimental
-    - cuántas horas de aprendizaje práctico-experimental exige la carrera en total
-    - cuántas horas de aprendizaje autónomo y cuántas de aprendizaje práctico experimental exige la carrera en total
-    - horas de aprendizaje autónomo
-    - horas de aprendizaje práctico
-    - horas totales de la carrera
-    - cuántas horas en total tiene la carrera
-    - total de horas de la carrera
-    - cuántas horas son en total
-    - horas de contacto con el docente
-    - organización del aprendizaje
-    - resumen de horas
-    - cuántas horas de prácticas laborales
-    - horas de prácticas preprofesionales
-    - cuántas horas de servicio comunitario
-    - cuántos créditos en total
-    - total de créditos para graduarme
-    - cuántas asignaturas tiene la carrera
-    - número de materias en total
-    - cuántas materias tiene la carrera
-    - materias del nivel uno
-    - materias del nivel dos
-    - materias del nivel tres
-    - materias del nivel cuatro
-    - materias del nivel cinco
-    - materias del nivel seis
-    - materias del nivel siete
-    - materias del nivel ocho
-    - materias del nivel nueve
-    - qué materias hay en el primer semestre
-    - qué materias hay en el segundo semestre
-    - qué materias hay en el tercer semestre
-    - qué materias hay en el cuarto semestre
-    - qué materias hay en el quinto semestre
-    - qué materias hay en el sexto semestre
-    - qué materias hay en el séptimo semestre
-    - qué materias hay en el octavo semestre
-    - qué materias hay en el noveno semestre
-    - prerrequisitos de inteligencia artificial
-    - prerrequisitos para tomar machine learning
-    - qué necesito para tomar seguridad informática
-    - requisitos para cloud computing
-    - cuántos créditos tiene inteligencia artificial
-    - en qué nivel está seguridad informática
-    - en qué semestre se ve computación gráfica
-    - cuándo se ve redes de computadores
-    - qué título otorga la carrera
+    - cuál es el enfoque de la carrera
+    - en qué áreas podré trabajar
+    - qué objetivos busca la formación
+    - perfil de la carrera
+    - campo laboral
+    - para qué me prepara la carrera
+    - qué tipo de profesional forma
+    - en qué puedo trabajar al graduarme
+    - título que otorga la carrera
+    - qué es ciencias de la computación
+
+- intent: preguntar_plan_estudios
+  examples: |
     - cuánto dura la carrera
-    - duración de la carrera en años
-    - requisitos adicionales para graduarse
-    - necesito inglés para graduarme
-    - qué nivel de inglés se necesita
-    - se necesita deportes para graduarse
-    - qué es el trabajo de integración curricular
-    - qué es el examen complexivo
-    - información sobre prácticas laborales
-    - cuándo se hacen las prácticas preprofesionales
+    - qué veré en los primeros semestres
+    - cuáles son las materias de especialidad
+    - cuándo se ve ingeniería de software
+    - cuándo se ve inteligencia artificial
+    - plan de estudios
+    - materias de la carrera
+    - duración en semestres
+    - primer semestre materias
+    - estructuras de datos
+    - redes computadores
+    - sistemas operativos
+    - cuántos semestres tiene la carrera
+    - qué materias hay
+    - qué se estudia en la carrera
+    - cuándo se dicta inteligencia artificial
+    - en qué nivel está ingeniería de software
+
+- intent: preguntar_requisitos_ingreso
+  examples: |
+    - qué necesito para entrar a la carrera
+    - requisitos de ingreso
+    - cómo me inscribo
+    - qué puntaje necesito para ingresar
+    - requisitos para entrar a la EPN
+    - cómo ingresar a la carrera
+    - qué pide el SNNA
+    - qué necesito para postular
+
+- intent: preguntar_requisitos_graduacion
+  examples: |
+    - qué necesito para graduarme
+    - requisitos de graduación
+    - cuántos créditos necesito para graduarme
+    - créditos para graduarme
+    - suficiencia de inglés
+    - trabajo de integración curricular
+    - unidad de integración curricular
+    - cuántas materias debo aprobar
+    - qué necesito para obtener el título
+
+- intent: preguntar_practicas
+  examples: |
+    - cuántas horas de prácticas preprofesionales son
+    - prácticas laborales
+    - servicio comunitario
+    - cuántas horas de servicio comunitario
+    - cuántas horas de prácticas
+    - cómo se distribuyen las horas de prácticas
+    - qué son las prácticas preprofesionales
+
+- intent: preguntar_documentos
+  examples: |
+    - qué documentos debo entregar al final
+    - qué formularios se requieren para graduarse
+    - expediente de graduación
+    - formulario f aa 211
+    - registro bibliográfico
+    - qué papeles necesito para graduarme
+    - documentos de graduación
+    - formularios de graduación
+
+- intent: preguntar_contacto
+  examples: |
+    - dónde están ubicados
+    - cuál es el horario y correo de la facultad
+    - contacto de la facultad
+    - ubicación de la facultad
+    - edificio de la facultad
+    - correo de la facultad
+    - horario de atención
+    - cómo contacto a la facultad
+    - en qué edificio está la facultad
+
+- intent: out_of_scope
+  examples: |
+    - cuál es la capital de Francia
+    - recomiéndame una película
+    - cómo hago una torta de chocolate
+    - cuánto cuesta un iPhone
+    - quién ganó el partido anoche
+    - cuál es el clima hoy
+    - cuéntame un chiste
+    - qué es la fotosíntesis
+    - cómo se llama el presidente
+    - dónde queda el aeropuerto
+    - qué hora es
+    - cómo se hace la paella
+    - háblame de historia universal
+    - cuánto es dos más dos
+    - qué es el bitcoin

@@ -1,7 +1,7 @@
 version: "3.1"
 
 stories:
-- story: Caso de prueba 1 - Saludo y despedida
+- story: Prueba 1 - Saludo y despedida
   steps:
   - user: |
       hola
@@ -12,13 +12,16 @@ stories:
     intent: goodbye
   - action: utter_goodbye
 
-- story: Caso de prueba 2 - Pregunta al RAG
+- story: Prueba 2 - Pregunta sobre la carrera
   steps:
   - user: |
-      buenas tardes
-    intent: greet
-  - action: utter_greet
-  - user: |
-      cuántos créditos necesito para graduarme
+      cuánto dura la carrera
     intent: hacer_pregunta
-  - action: action_consultar_pdf
+  - action: utter_responder_pregunta
+
+- story: Prueba 3 - Pregunta de requisitos
+  steps:
+  - user: |
+      qué necesito para graduarme
+    intent: hacer_pregunta
+  - action: utter_responder_pregunta

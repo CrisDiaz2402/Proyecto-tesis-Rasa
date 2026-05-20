@@ -3,17 +3,95 @@ version: "3.1"
 intents:
   - greet
   - goodbye
-  - hacer_pregunta  # <--- NUEVA INTENCIÓN
+  - preguntar_perfil
+  - preguntar_plan_estudios
+  - preguntar_requisitos_ingreso
+  - preguntar_requisitos_graduacion
+  - preguntar_practicas
+  - preguntar_documentos
+  - preguntar_contacto
+  - out_of_scope  
 
 responses:
   utter_greet:
-    - text: "¡Hola! Soy el Asistente de Ciencias de la Computación de la EPN. ¿En qué te puedo ayudar hoy?"
+    - text: "¡Hola! Soy el Asistente de Ciencias de la Computación de la EPN. Puedo ayudarte con información sobre el perfil de la carrera, plan de estudios, requisitos de graduación y contacto de la facultad. ¿Qué necesitas saber?"
 
   utter_goodbye:
-    - text: "¡Hasta luego! Éxito en tus estudios."
+    - text: "¡Hasta luego! Éxito en tus estudios en la EPN."
 
-actions:
-  - action_consultar_pdf
+  utter_perfil:
+    - text: |
+        **PERFIL Y CAMPO LABORAL**
+        • Enfoque: estudio de fundamentos teóricos y técnicos para desarrollar sistemas computacionales eficientes.
+        • Áreas de trabajo: Desarrollo de Software e IA, Auditoría, Investigación y Emprendimiento Tecnológico.
+        • Objetivo: generar soluciones que apoyen la transformación productiva y tecnológica del Ecuador.
+
+        ¿Necesitas más información sobre otro tema?
+
+  utter_plan_estudios:
+    - text: |
+        **PLAN DE ESTUDIOS**
+        • Duración: 9 niveles (semestres) en modalidad presencial.
+        • Nivel 1 incluye: Programación de Fundamentos, Análisis Matemático, Álgebra Lineal y Química.
+        • Materias de especialidad: Estructuras de Datos, Redes, Sistemas Operativos y Computación Gráfica.
+        • Ingeniería de Software I se dicta en el 5to nivel.
+        • Inteligencia Artificial se dicta en el 7mo nivel.
+
+        ¿Necesitas más información sobre otro tema?
+
+  utter_requisitos_ingreso:
+    - text: |
+        **REQUISITOS DE INGRESO**
+        • Título de bachiller vigente.
+        • Puntaje mínimo definido por el SNNA (Sistema Nacional de Nivelación y Admisión).
+
+        ¿Necesitas más información sobre otro tema?
+
+  utter_requisitos_graduacion:
+    - text: |
+        **REQUISITOS DE GRADUACIÓN**
+        • Aprobar 225 créditos totales (57 materias, incluye 3 optativas).
+        • Suficiencia de inglés nivel B1.
+        • 240 horas de prácticas preprofesionales.
+        • Aprobar la unidad de integración curricular.
+
+        ¿Necesitas más información sobre otro tema?
+
+  utter_practicas:
+    - text: |
+        **PRÁCTICAS PREPROFESIONALES**
+        • Total: 240 horas distribuidas en:
+          - 144 horas de Prácticas Laborales.
+          - 96 horas de Servicio Comunitario.
+
+        ¿Necesitas más información sobre otro tema?
+
+  utter_documentos:
+    - text: |
+        **DOCUMENTOS Y FORMULARIOS PARA GRADUACIÓN**
+        • Expediente de graduación.
+        • Currículo certificado.
+        • Certificado de créditos aprobados.
+        • Certificado de no adeudar a la institución.
+        • Formulario F_AA_211 (No adeudar).
+        • Formulario BRB_TIC_1 (Registro bibliográfico).
+
+        ¿Necesitas más información sobre otro tema?
+
+  utter_contacto:
+    - text: |
+        **CONTACTO Y UBICACIÓN**
+        • Ubicación: Facultad de Ingeniería de Sistemas, Edificio 20, Piso 2, Oficina 201.
+        • Horario de atención: 08:00–17:00 (Receso 13:00–14:00).
+        • Correo: subdecano.sistemas@epn.edu.ec
+
+        ¿Necesitas más información sobre otro tema?
+
+  utter_out_of_scope:
+    - text: "Esa pregunta está fuera de mi alcance. Solo puedo ayudarte con información sobre Ciencias de la Computación en la EPN: perfil de carrera, plan de estudios, requisitos de ingreso, graduación, prácticas, documentos o contacto."
+
+  utter_default:
+    - text: "Lo siento, no entendí tu pregunta. Puedo ayudarte con información sobre el perfil de la carrera, plan de estudios, requisitos de ingreso, requisitos de graduación, prácticas, documentos o contacto. ¿Sobre cuál de esos temas necesitas información?"
 
 session_config:
   session_expiration_time: 60
